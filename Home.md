@@ -15,7 +15,7 @@ Lo único miembro del equipo es Mike Findlay.
 1. FSA_Restaurants_Belfast20181112-182218.csv - A CSV formatted file containing the dataset.
 1. fhrs_100x100.jpg - log of the Food Hygiene Rating database
 1. README.md file
-1. licencia.txt - CC-BY-SA-4.0 licence file
+1. LICENSE.txt - CC-BY-SA-4.0 licence file
 
 ## Recursos
 
